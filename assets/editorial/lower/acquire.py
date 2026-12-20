@@ -3,7 +3,7 @@ import json, urllib.parse, urllib.request
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 CACHE = ROOT / "assets/editorial/lower"
-HEADERS = {"User-Agent": "AIRO-LandingAssets/1.0 (https://airo.dev-heptivision.com)"}
+HEADERS = {"User-Agent": "AIRO-LandingAssets/1.0 (https://airo.kairun.dev)"}
 def get(url):
     with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=40) as response:
         return response.read()

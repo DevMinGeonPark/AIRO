@@ -7,8 +7,8 @@ await mkdir(output, { recursive: true });
 const checks = [], errors = [];
 const build = process.env.NEXT_DIST_DIR ?? '.next-airo-city-stories';
 for (const [type, base, width, height, theme] of [
-  [chromium, 'https://airo.dev-heptivision.com', 1920, 1080, 'dark'],
-  [webkit, 'https://airo.dev-heptivision.com', 390, 844, 'dark'],
+  [chromium, 'https://airo.kairun.dev', 1920, 1080, 'dark'],
+  [webkit, 'https://airo.kairun.dev', 390, 844, 'dark'],
   [chromium, 'http://localhost:3016', 320, 568, 'light'],
 ]) {
   const browser = await type.launch({ headless: true, ...(type === chromium ? { channel: 'chrome' } : {}) });

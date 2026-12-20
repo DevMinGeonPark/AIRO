@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { spawn } from 'node:child_process';
 import { isolatedCodexServer, runCodexJob } from './app-server.mjs';
-const DEFAULT_ORIGIN = 'https://airo.dev-heptivision.com';
+const DEFAULT_ORIGIN = 'https://airo.kairun.dev';
 // Self-hosted AIRO: run the connect script with AIRO_ORIGIN=https://your.server. Stored per device.
 function resolveOrigin(value) {
   const origin = (value || DEFAULT_ORIGIN).trim().replace(/\/$/, '');

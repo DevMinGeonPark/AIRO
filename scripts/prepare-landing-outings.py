@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / 'assets/maps/outings'
 CACHE.mkdir(parents=True, exist_ok=True)
 BASE = json.loads((ROOT / 'public/maps/dining-scenarios.json').read_text())
-HEADERS = {'User-Agent': 'AIRO-Landing-Demo/1.0 (https://airo.dev-heptivision.com)'}
+HEADERS = {'User-Agent': 'AIRO-Landing-Demo/1.0 (https://airo.kairun.dev)'}
 ENDPOINTS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter']
 
 def distance(a, b):

@@ -2,13 +2,13 @@ import {chromium,webkit,expect} from '@playwright/test';
 import assert from 'node:assert/strict';
 import {mkdir,readFile,writeFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
-const base=process.env.AIRO_VERIFY_URL??'https://airo.dev-heptivision.com';
+const base=process.env.AIRO_VERIFY_URL??'https://airo.kairun.dev';
 const output=new URL('../assets/validation/workspace/',import.meta.url);await mkdir(output,{recursive:true});
 const checks=[];
 for(const [engine,width] of [[chromium,1440],[chromium,390],[webkit,320]]){
  const browser=await engine.launch(engine===chromium?{channel:'chrome'}:{});
  try{
-  const page=await browser.newPage({viewport:{width,height:844},...(new URL(base).hostname==='127.0.0.1'?{extraHTTPHeaders:{'x-forwarded-host':'airo.dev-heptivision.com'}}:{})}),errors=[],requests=[];
+  const page=await browser.newPage({viewport:{width,height:844},...(new URL(base).hostname==='127.0.0.1'?{extraHTTPHeaders:{'x-forwarded-host':'airo.kairun.dev'}}:{})}),errors=[],requests=[];
   page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>requests.push(r.url()));
   await page.goto(`${base}/docs/codex`,{waitUntil:'networkidle'});
   await expect(page.getByRole('heading',{name:'내 Codex로, 여기서 여행 만들기.'})).toBeVisible();
