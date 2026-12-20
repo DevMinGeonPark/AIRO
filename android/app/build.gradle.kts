@@ -5,7 +5,7 @@ plugins {
     id("org.jetbrains.kotlin.plugin.serialization")
 }
 
-val airoBaseUrl = providers.gradleProperty("airoBaseUrl").orElse("https://airo.dev-heptivision.com").get().trimEnd('/')
+val airoBaseUrl = providers.gradleProperty("airoBaseUrl").orElse("https://airo.kairun.dev").get().trimEnd('/')
 require(airoBaseUrl.startsWith("https://") || airoBaseUrl.startsWith("http://10.0.2.2:") || airoBaseUrl.startsWith("http://127.0.0.1:")) {
     "Use HTTPS for AIRO; local emulator development may use http://10.0.2.2:PORT."
 }

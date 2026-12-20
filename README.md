@@ -6,7 +6,7 @@
 
 떠오른 생각을 대화로 던지면 일정이 됩니다. 그 일정은 지도 위 실제 도로를 따라 그려지고, 저장한 장소와 예약 자료, 예산이 일정 곁에 모입니다. 웹뿐 아니라 Claude, Cursor, Codex, ChatGPT 어디에서든 같은 여행을 보고 고칠 수 있습니다.
 
-작성자가 직접 쓰는 인스턴스: https://airo.dev-heptivision.com (공개 서비스가 아닙니다. 직접 쓰려면 [셀프호스팅](SELF_HOSTING.md))
+작성자가 직접 쓰는 인스턴스: https://airo.kairun.dev (공개 서비스가 아닙니다. 직접 쓰려면 [셀프호스팅](SELF_HOSTING.md))
 
 ## 실제 동작
 

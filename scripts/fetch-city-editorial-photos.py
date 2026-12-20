@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 CACHE=ROOT/'assets/editorial/cities'; CACHE.mkdir(parents=True,exist_ok=True)
 PUBLIC=ROOT/'public/travel/cities'; PUBLIC.mkdir(parents=True,exist_ok=True)
-HEADERS={'User-Agent':'AIRO-LandingAssets/1.0 (https://airo.dev-heptivision.com)'}
+HEADERS={'User-Agent':'AIRO-LandingAssets/1.0 (https://airo.kairun.dev)'}
 def get(url):
  with urllib.request.urlopen(urllib.request.Request(url,headers=HEADERS),timeout=35) as response:return response.read()
 def plain(value):return html.unescape(re.sub('<[^>]+>','',value)).strip()

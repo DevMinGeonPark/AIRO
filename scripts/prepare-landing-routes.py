@@ -44,7 +44,7 @@ for city in cities:
             for attempt in range(3):
                 time.sleep(1.2 if attempt == 0 else 5 * attempt)
                 try:
-                    req = urllib.request.Request(ENDPOINT, data=json.dumps(request).encode(), headers={'Content-Type': 'application/json', 'User-Agent': 'AIRO-Route-Snapshot/1.0 (https://airo.dev-heptivision.com)'})
+                    req = urllib.request.Request(ENDPOINT, data=json.dumps(request).encode(), headers={'Content-Type': 'application/json', 'User-Agent': 'AIRO-Route-Snapshot/1.0 (https://airo.kairun.dev)'})
                     with urllib.request.urlopen(req, timeout=45) as stream:
                         response = json.load(stream)
                     assert len(response['trip']['legs']) == 2

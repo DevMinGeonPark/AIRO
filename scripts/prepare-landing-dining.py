@@ -20,7 +20,7 @@ source = (ROOT / 'src/lib/landing-map.ts').read_text().split('const trips: Journ
 stops = [[name, float(lng), float(lat)] for name, lng, lat in re.findall(r'name: "([^"]+)", coordinate: \[([\d.]+), ([\d.]+)\]', source)]
 cities = [{'id': 'kyoto', 'name': '교토', 'stops': [stops[:3]]}, *json.loads((ROOT / 'src/lib/landing-destinations.json').read_text())]
 cities.sort(key=lambda city: (city['id'] not in ['lima', 'kyoto'], city['id']))
-HEADERS = {'User-Agent': 'AIRO-Landing-Demo/1.0 (https://airo.dev-heptivision.com)'}
+HEADERS = {'User-Agent': 'AIRO-Landing-Demo/1.0 (https://airo.kairun.dev)'}
 
 def distance(a, b):
     return math.hypot((a[0] - b[0]) * math.cos(math.radians((a[1] + b[1]) / 2)), a[1] - b[1]) * 111000

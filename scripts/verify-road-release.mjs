@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile, writeFile } from 'node:fs/promises';
 import { chromium, webkit, expect } from '@playwright/test';
 
-const publicUrl = 'https://airo.dev-heptivision.com', preview = process.env.PREVIEW_URL ?? 'http://localhost:3016';
+const publicUrl = 'https://airo.kairun.dev', preview = process.env.PREVIEW_URL ?? 'http://localhost:3016';
 const build = process.env.NEXT_DIST_DIR ?? '.next-airo-swift';
 const errors = [], checks = [];
 for (const [engine, base, width, height, reducedMotion] of [[webkit, publicUrl, 390, 844, 'no-preference'], [chromium, publicUrl, 1440, 900, 'reduce'], [chromium, preview, 320, 568, 'reduce']]) {

@@ -4,7 +4,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 
 // No user sign-in, email delivery, token exchange, or model requests.
 // Each Google authorization is immediately cancelled without visiting Google.
-const origin = new URL(process.env.AIRO_VERIFY_URL ?? 'https://airo.dev-heptivision.com').origin;
+const origin = new URL(process.env.AIRO_VERIFY_URL ?? 'https://airo.kairun.dev').origin;
 const output = new URL('../.backups/android-completion/mobile-auth-preflight.json', import.meta.url);
 const nativeCallback = 'com.heptivision.airo://auth/callback';
 const report = { origin, checkedAt: new Date().toISOString(), checks: [], actualUserLogin: false, emailSent: false, modelCalls: 0 };
